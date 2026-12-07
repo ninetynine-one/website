@@ -99,6 +99,7 @@ export const services = [
       { label: "Aplicaciones web", detail: "SaaS" },
       { label: "Apps móviles", detail: "iOS y Android" },
       { label: "Videojuegos", detail: "Descargables y online" },
+      { label: "Microapps", detail: "Gestión y reservas para negocios de una persona" },
     ],
   },
   {
