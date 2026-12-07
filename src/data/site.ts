@@ -2,6 +2,7 @@ import storiaLight from "@/assets/projects/storia-light.png"
 import storiaDark from "@/assets/projects/storia-dark.png"
 // La app de cursos solo tiene modo oscuro: la misma captura sirve para ambos temas.
 import cursos from "@/assets/projects/cursos-dark.png"
+import mia from "@/assets/projects/mia.png"
 
 export const site = {
   name: "Ninety Nine One",
@@ -282,5 +283,17 @@ export const projects = [
     image: { light: cursos, dark: cursos },
     description:
       "Hecha por y para el fundador de la empresa, instructor de desarrollo de software: venta de cursos, lecciones en video y texto, pruebas, retos revisados y certificados, con un panel de administración donde la IA asiste en la creación de contenido.",
+  },
+  {
+    name: "Mía(u) Beauty Studio",
+    kind: "Microapp",
+    status: "En producción",
+    url: "https://mia-beauty-studio-ruby.vercel.app",
+    cta: "Conocer la app",
+    caption: "mia-beauty-studio · 2026",
+    // La app no tiene modo oscuro: la misma captura sirve para ambos temas.
+    image: { light: mia, dark: mia },
+    description:
+      "La app de un estudio de manicure: página pública con precios, fotos y reseñas, reserva de horas en línea con abono por transferencia, ficha de cada clienta y recordatorios por WhatsApp cuando le toca volver. Generada con nuestro builder de microapps y publicada en un día.",
   },
 ]
