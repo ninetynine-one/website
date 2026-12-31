@@ -157,6 +157,7 @@ export const values = [
 
 export const projectTypes = [
   "App o videojuego",
+  "Microapp para mi negocio",
   "Software a medida",
   "Asesoría técnica",
   "Revisión de proyecto",
