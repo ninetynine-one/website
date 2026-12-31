@@ -99,7 +99,10 @@ export const services = [
       { label: "Aplicaciones web", detail: "SaaS" },
       { label: "Apps móviles", detail: "iOS y Android" },
       { label: "Videojuegos", detail: "Descargables y online" },
-      { label: "Microapps", detail: "Gestión y reservas para negocios de una persona" },
+      {
+        label: "Microapps",
+        detail: "Gestión y reservas para negocios de una persona",
+      },
     ],
   },
   {
@@ -193,6 +196,12 @@ export const startPoints = [
     title: "Tengo una idea de app o juego",
     description: "La convertimos en un producto que se pueda lanzar.",
     type: "App o videojuego",
+  },
+  {
+    title: "Tengo un negocio y quiero ordenar mis reservas",
+    description:
+      "Una microapp con precios, agenda y recordatorios, lista en días.",
+    type: "Microapp para mi negocio",
   },
   {
     title: "Necesito software para mi empresa",
